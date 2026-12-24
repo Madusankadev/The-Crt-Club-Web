@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#14151d">
+    <title>Movie</title>
+    <meta name="description" content="Watch movies and series. Search, filter and stream instantly.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/movie.css">
+</head>
+<body data-page="movie" data-title="Movie">
+<div id="app">
+<div class="moviePageContent container" id="moviePageContent">
+    <main>
+        <section class="stage">
+            <div class="player buffering" id="player">
+                <video id="moviePlayer" class="moviePlayer" controls preload="metadata" playsinline></video>
+                <div class="spinner" aria-hidden="true"></div>
+                <div class="playerOverlay" id="playerOverlay" hidden></div>
+                <div class="playerTools">
+                    <button class="tool tTheater" id="tTheater" aria-pressed="false" title="Theater mode (t)"><svg
+                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#fff">
+                            <path
+                                d="M4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4H20q0.83,0 1.41,0.59Q22,5.18 22,6V18q0,0.82-0.59,1.41T20,20H4Zm0-5H20V6H4v9Z" />
+                        </svg><span>Theater</span></button>
+                    <button class="tool" id="tFull" title="Full screen (f)"><svg viewBox="0 0 26 26">
+                            <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                        </svg><span>Full screen</span></button>
+                </div>
+            </div>
+            <div class="episodes" id="episodes" hidden></div>
+        </section>
+
+        <section class="desc" id="detailSection">
+            <h1 class="title" id="title"></h1>
+            <p class="year" id="year"></p>
+            <div class="badges" id="badges"></div>
+
+            <div class="videoAction">
+                <button class="btn" id="bLike" aria-pressed="false"><svg viewBox="0 0 24 24">
+                        <path d="M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.500-8 11-8 11z" />
+                    </svg><span id="likeLabel">Like</span></button>
+                <button class="btn" id="bShare"><svg viewBox="0 0 24 24">
+                        <path d="M12 15V3M7 8l5-5 5 5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" />
+                    </svg>Share</button>
+                <button class="btn" id="bList"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" height="40px"
+                        width="40px" fill="#b6b9c6">
+                        <path d="M18.61,21.39H8.33V18.61H18.61V8.33h2.78V18.61H31.67v2.78H21.39V31.67H18.61V21.39Z" />
+                    </svg><span class="wlLabel">Watchlist</span></button>
+            </div>
+
+            <div class="detailBox">
+                <p class="synopsis" id="desc"></p>
+                <dl class="facts" id="facts"></dl>
+            </div>
+        </section>
+    </main>
+
+    <aside class="side">
+        <h2 class="h2">More to watch</h2>
+        <div id="related" class="related"></div>
+    </aside>
+</div>
+</div>
+    <noscript><p class="noscript">Please enable JavaScript to browse and watch.</p></noscript>
+    <script src="config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/movie.js"></script>
+</body>
+</html>

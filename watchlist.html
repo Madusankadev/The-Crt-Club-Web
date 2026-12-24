@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#14151d">
+    <title>Watchlist</title>
+    <meta name="description" content="Watch movies and series. Search, filter and stream instantly.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/browse.css">
+</head>
+<body data-page="watchlist" data-title="Watchlist">
+<div id="app">
+<main class="browsePage container">
+    <div class="pageHead row">
+        <div>
+            <h1>Your watchlist</h1>
+            <p id="wlInfo" class="muted" aria-live="polite">Loading…</p>
+        </div>
+        <button class="btn ghost" id="wlClear" hidden>Clear all</button>
+    </div>
+    <div class="allMovieContainer">
+        <div class="newUploads" id="wlGrid"></div>
+        <div class="feedStatus" id="wlStatus"></div>
+    </div>
+</main>
+</div>
+    <noscript><p class="noscript">Please enable JavaScript to browse and watch.</p></noscript>
+    <script src="config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/watchlist.js"></script>
+</body>
+</html>
